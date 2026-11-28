@@ -18,6 +18,7 @@ ground rules, ideation, building from a plan, and hackathon proposal scoring.
 | `arbiter` | Scores a written hackathon proposal against competition weights, applies red-flag caps, and reports the gaps worth the most points. Never writes proposal text. |
 | `crystal-lake` | Checks writing for AI-sounding patterns and rewrites it in your voice. Keeps every fact and never promises to pass a detector. |
 | `excalibur` | `/excalibur` runs one task hands-off in one of three decision styles, within a list of things it always asks about first. |
+| `moat` | A security checklist for your own websites and web apps: 14 common attacks plus extra checks, each marked pass, fail or not tested. |
 
 ## How they fit together
 
